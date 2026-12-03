@@ -7,8 +7,9 @@
 One adorable kitten, drawn entirely in code. A big-eyed kitten sits on a pink
 cushion, one paw raised to bat a ball of blue yarn, blush on its cheeks,
 tabby stripes on its forehead, huge glossy teal eyes with double highlights.
-Everything is deterministic Pillow drawing on a 2048x2048 supersample canvas
-downscaled to 1024x1024 with LANCZOS — no randomness, no network, no clock.
+Everything is drawn by a dependency-free software rasterizer (pure
+standard-library Python: scanline shapes into an RGB buffer, hand-rolled PNG
+encoder) at 1024x1024 — no randomness, no network, no clock, no packages.
 
 ## Run it
 
